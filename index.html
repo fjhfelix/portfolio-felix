@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Felix Pham | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Modern Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css?family=Inter:400,600,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <img src="images/avatar.jpg" alt="Your Avatar" class="avatar" />
+        <div class="header-info">
+          <h1>Felix（范家豪）</h1>
+          <p class="subtitle">Informatics Student of YZU</p>
+        </div>
+      </header>
+      <nav class="tabs">
+        <input type="radio" name="tab" id="tab-1" checked />
+        <input type="radio" name="tab" id="tab-2" />
+        <input type="radio" name="tab" id="tab-3" />
+        <div class="tabs-labels">
+          <label for="tab-1" class="tab-label">About</label>
+          <label for="tab-2" class="tab-label">Projects</label>
+          <label for="tab-3" class="tab-label">Contact</label>
+        </div>
+        <section class="tab-content" id="content-1">
+          <h2>About Me</h2>
+          <p>
+            I'm Felix, an Informatics student at Yuan Ze University. My passion
+            is transforming data into smart solutions, blending creativity &
+            tech for social impact.
+          </p>
+        </section>
+        <section class="tab-content" id="content-2">
+          <h2>Projects</h2>
+          <div class="projects-grid">
+            <div class="project-box">
+              <span class="project-title">People Detection</span>
+              <span class="project-desc"
+                >AI-powered computer vision tool that analyzes live exam room
+                camera footage to automatically detect abnormal behaviors and
+                possible cheating attempts, helping ensure test integrity.
+              </span>
+            </div>
+            <div class="project-box">
+              <span class="project-title">AI Story Generator WebApp</span>
+              <span class="project-desc"
+                >Generate creative stories using AI technology.</span
+              >
+            </div>
+            <div class="project-box">
+              <span class="project-title">Online CV Assistant</span>
+              <span class="project-desc"
+                >Smart CV builder for international students.</span
+              >
+            </div>
+          </div>
+        </section>
+        <section class="tab-content" id="content-3">
+          <h2>Contact</h2>
+          <p>
+            Email:
+            <a href="mailto:youremail@email.com">phiphi.pham@outlook.com</a>
+          </p>
+          <p>
+            LinkedIn:
+            <a href="https://linkedin.com/in/felixpham05">Felix Pham</a>
+          </p>
+        </section>
+      </nav>
+      <footer>&copy; 2025 Felix Pham</footer>
+    </div>
+  </body>
+</html>
